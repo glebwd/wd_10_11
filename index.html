@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>задание 1</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <h1 id="title">Список дел</h1>
+
+    <ul id="list">
+        <li>купить еду</li>
+        <li>сделать лабы</li>
+        <li>сдать курсовую</li>
+        <li>позвонить маме</li>
+    </ul>
+
+    <button id="btn">Нажми</button>
+
+    <script>
+        $("#btn").click(function () {
+            $("#title").text("Новый заголовок");
+            $("#list").append("<li>Изучить jQuery</li>");
+            $("#list li:nth-child(even)").css("background-color", "gray");
+            $("#list li:nth-child(odd)").css("background-color", "white");
+        });
+    </script>
+</body>
+</html>
